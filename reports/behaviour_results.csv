@@ -1,0 +1,21 @@
+category,sentence_a,sentence_b,label,baseline,distilbert_score,distilbert
+voice,Mayor rejects closure plan,Closure plan rejected by mayor,1,1,0.18574817,0
+voice,The council approved the budget,The budget was approved by the council,1,1,0.2329834,0
+voice,Police arrested the suspect on Monday,The suspect was arrested by police on Monday,1,1,0.15636468,0
+synonym,Concert moved back to next spring,Concert postponed to next spring,1,1,0.21991572,0
+synonym,Principals call for changes to the scheme,Principals urge changes to the scheme,1,1,0.77737486,1
+synonym,Officials say the door is open for his return,His return remains possible officials say,1,1,0.18780611,0
+role_swap,Editor interviews mayor,Mayor interviews editor,0,1,0.28097844,0
+role_swap,Flights from New York to Florida,Flights from Florida to New York,0,0,0.003331005,0
+role_swap,The bank sued the company,The company sued the bank,0,1,0.21121155,0
+negation,The mayor approved the plan,The mayor did not approve the plan,0,1,0.55280364,1
+negation,Study finds link between coffee and sleep,Study finds no link between coffee and sleep,0,1,0.90232664,1
+negation,Team will play on Sunday,Team will not play on Sunday,0,1,0.5538416,1
+number,Company cuts 300 jobs,Company cuts 3000 jobs,0,1,0.37619987,0
+number,Rates rise by 2 percent,Rates rise by 3 percent,0,1,0.660503,1
+number,Third boat intercepted this month,Second boat intercepted this month,0,1,0.38023552,0
+action,Mayor rejects closure plan,Mayor approves closure plan,0,1,0.40238312,0
+action,Senate delays the bill,Senate passes the bill,0,1,0.20764472,0
+action,Prices fall in November,Prices rise in November,0,0,0.30293712,0
+certainty,Officials say storm could hit the coast,Officials say storm will hit the coast,0,1,0.9757579,1
+certainty,Company may close plant,Company will close plant,0,0,0.18509696,0

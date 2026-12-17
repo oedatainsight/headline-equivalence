@@ -1,0 +1,25 @@
+# One place for every setting (config as code). Scripts read this file,
+# so a run is fully described by: code commit + this file + data checksum.
+seed: 42
+data:
+  # Google's direct archive returned 403, so we use the official mirror on Hugging Face.
+  hf_repo: google-research-datasets/paws
+  hf_config: labeled_final
+  hf_revision: null     # filled in automatically on first download, then pinned
+  raw_dir: data/raw
+  splits: {train: train.tsv, dev: dev.tsv, test: test.tsv}
+  expected_rows: {train: 49401, dev: 8000, test: 8000}
+baseline:
+  C_grid: [0.1, 1.0, 10.0]
+  drop_conflicting_train_pairs: true   # Step 2 found 15 train pairs labelled both ways
+tracking_uri: sqlite:///mlflow.db
+transformer:
+  checkpoint: distilbert/distilbert-base-cased
+  max_length: 192       # Step 2 audit: longest pair is 149 tokens, so nothing is cut
+  learning_rates: [2.0e-5, 3.0e-5]
+  epochs: 3
+  batch_size: 32
+policy:
+  uncertain_band: null  # frozen in Step 7 from dev data only
+gate:
+  min_macro_f1_gain: 0.03

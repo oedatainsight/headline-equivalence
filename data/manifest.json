@@ -1,0 +1,23 @@
+{
+  "source": "https://huggingface.co/datasets/google-research-datasets/paws",
+  "config": "labeled_final",
+  "hf_revision": "161ece9501cf0a11f3e48bd356eaa82de46d6a09",
+  "retrieved_utc": "2026-12-10T15:40:46+00:00",
+  "splits": {
+    "train": {
+      "path": "data/raw/train.tsv",
+      "rows": 49401,
+      "sha256": "28cea292e3fe964ca951cc3fd08e8edcdc31ea7118eafc7b9725b5702e78f50c"
+    },
+    "dev": {
+      "path": "data/raw/dev.tsv",
+      "rows": 8000,
+      "sha256": "069c5c604db421f5d3513e932e9b1025456f1ffa7321ddb8336189bbc627bd67"
+    },
+    "test": {
+      "path": "data/raw/test.tsv",
+      "rows": 8000,
+      "sha256": "51fc5f45bf33e7991a0c09b38bb4ff1ee482afd170128ae5ae5d8c4ba1d250cf"
+    }
+  }
+}

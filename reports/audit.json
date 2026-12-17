@@ -1,0 +1,74 @@
+{
+  "train": {
+    "blank_rows": 0,
+    "share_label_1": 0.4419,
+    "exact_dups": 52,
+    "reversed_pairs": 44,
+    "label_conflicts": 15
+  },
+  "dev": {
+    "blank_rows": 0,
+    "share_label_1": 0.4424,
+    "exact_dups": 6,
+    "reversed_pairs": 5,
+    "label_conflicts": 0
+  },
+  "test": {
+    "blank_rows": 0,
+    "share_label_1": 0.442,
+    "exact_dups": 18,
+    "reversed_pairs": 6,
+    "label_conflicts": 5
+  },
+  "leakage": {
+    "train_dev": {
+      "pairs": 0,
+      "sentences": 0,
+      "ids": 8000
+    },
+    "train_test": {
+      "pairs": 0,
+      "sentences": 0,
+      "ids": 8000
+    },
+    "dev_test": {
+      "pairs": 0,
+      "sentences": 0,
+      "ids": 8000
+    }
+  },
+  "jaccard_by_label": {
+    "0": 0.8927,
+    "1": 0.8926
+  },
+  "token_lengths": {
+    "train": {
+      "p50": 54,
+      "p95": 79,
+      "p99": 89,
+      "max": 149,
+      "over_64": 12416,
+      "over_128": 7,
+      "over_256": 0
+    },
+    "dev": {
+      "p50": 54,
+      "p95": 80,
+      "p99": 88,
+      "max": 114,
+      "over_64": 1902,
+      "over_128": 0,
+      "over_256": 0
+    },
+    "test": {
+      "p50": 53,
+      "p95": 79,
+      "p99": 93,
+      "max": 121,
+      "over_64": 2044,
+      "over_128": 0,
+      "over_256": 0
+    }
+  },
+  "suggested_max_length": 192
+}

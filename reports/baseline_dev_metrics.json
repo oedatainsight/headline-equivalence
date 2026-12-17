@@ -1,0 +1,25 @@
+{
+  "C": 0.1,
+  "accuracy": 0.5554,
+  "macro_f1": 0.5479,
+  "false_equivalence": 0.6174,
+  "confusion_matrix": [
+    [
+      1707,
+      2754
+    ],
+    [
+      803,
+      2736
+    ]
+  ],
+  "coefficients": {
+    "word_tfidf_cosine": 1.001,
+    "char_tfidf_cosine": -0.165,
+    "token_jaccard": -0.263,
+    "len_diff_abs": -0.322,
+    "len_ratio": -0.417,
+    "negation_mismatch": -0.014,
+    "number_mismatch": -0.028
+  }
+}

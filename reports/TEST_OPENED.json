@@ -1,0 +1,11 @@
+{
+  "model_sha256": "a4a92dce9842d81a0d6948c4cdb5fc5b5c37879ed9b3337d3630a8f3611c86f0",
+  "policy": {
+    "t_low": 0.36,
+    "t_high": 0.99,
+    "target_purity": 0.95
+  },
+  "baseline_sha256": "af08905371c89373f9c31d9368177e53f756e5a6f9b7419f3ee61a4cdfba194b",
+  "reopen_reason": "first run crashed while saving the report; no test numbers were displayed",
+  "opened_utc": "2026-12-10T18:21:55Z"
+}

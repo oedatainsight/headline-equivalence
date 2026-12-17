@@ -1,0 +1,47 @@
+{
+  "model_version": "heq-distilbert-20261210-a4a92dce",
+  "code_revision": "no-git-0.1.0",
+  "base_checkpoint": "distilbert/distilbert-base-cased",
+  "max_length": 192,
+  "policy": {
+    "t_low": 0.36,
+    "t_high": 0.99,
+    "target_purity": 0.95
+  },
+  "data": {
+    "source": "https://huggingface.co/datasets/google-research-datasets/paws",
+    "config": "labeled_final",
+    "hf_revision": "161ece9501cf0a11f3e48bd356eaa82de46d6a09",
+    "retrieved_utc": "2026-12-10T15:40:46+00:00",
+    "splits": {
+      "train": {
+        "path": "data/raw/train.tsv",
+        "rows": 49401,
+        "sha256": "28cea292e3fe964ca951cc3fd08e8edcdc31ea7118eafc7b9725b5702e78f50c"
+      },
+      "dev": {
+        "path": "data/raw/dev.tsv",
+        "rows": 8000,
+        "sha256": "069c5c604db421f5d3513e932e9b1025456f1ffa7321ddb8336189bbc627bd67"
+      },
+      "test": {
+        "path": "data/raw/test.tsv",
+        "rows": 8000,
+        "sha256": "51fc5f45bf33e7991a0c09b38bb4ff1ee482afd170128ae5ae5d8c4ba1d250cf"
+      }
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.8909,
+    "macro_f1": 0.8901,
+    "false_equivalence": 0.1279
+  },
+  "files": {
+    "config.json": "69aded661146577a800f29dddd3237af7d5efb0d1f02da908a4a49ed64e4c5e0",
+    "dev_metrics.json": "9f521d01857214dd6a47431cb90092ecae9bd7985648e95ecf296200fbf659b2",
+    "model.safetensors": "a4a92dce9842d81a0d6948c4cdb5fc5b5c37879ed9b3337d3630a8f3611c86f0",
+    "tokenizer.json": "343989712a36cd8b253efeaf8baf6a08b9d2583f78e395e83832e8ee9f8d8ee1",
+    "tokenizer_config.json": "9cd988573a9588a6085cd353eeefa09b803dba75b03f58d0c1d302aad3078193"
+  },
+  "created_utc": "2026-12-10T18:22:12Z"
+}

@@ -1,0 +1,9 @@
+.venv
+data
+mlruns
+mlflow.db
+artifacts/*
+!artifacts/bundle
+artifacts/bundle/*
+!artifacts/bundle/current
+**/__pycache__

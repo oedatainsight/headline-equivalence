@@ -1,0 +1,8 @@
+{
+  "lr": 2e-05,
+  "epoch": 3,
+  "dev_loss": 0.3020327844619751,
+  "dev_accuracy": 0.897875,
+  "dev_macro_f1": 0.8973069388912653,
+  "dev_false_equivalence": 0.12822237166554584
+}

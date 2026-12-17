@@ -1,0 +1,7 @@
+# Serving-only dependencies (CPU). Same pins as the training environment.
+torch==2.15.0
+transformers==5.27.0
+numpy==2.5.5
+fastapi==0.166.0
+uvicorn==0.56.0
+pydantic==2.14.4

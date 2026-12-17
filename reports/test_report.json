@@ -1,0 +1,113 @@
+{
+  "reopened": true,
+  "reopen_reason": "first run crashed while saving the report; no test numbers were displayed",
+  "policy": {
+    "t_low": 0.36,
+    "t_high": 0.99,
+    "target_purity": 0.95
+  },
+  "baseline": {
+    "accuracy": 0.5416,
+    "macro_f1": 0.533,
+    "false_equivalence": 0.6364,
+    "precision_not_eq": 0.6627,
+    "recall_not_eq": 0.3636,
+    "precision_eq": 0.4882,
+    "recall_eq": 0.7664,
+    "confusion_matrix": [
+      [
+        1623,
+        2841
+      ],
+      [
+        826,
+        2710
+      ]
+    ]
+  },
+  "distilbert": {
+    "accuracy": 0.8909,
+    "macro_f1": 0.8901,
+    "false_equivalence": 0.1279,
+    "precision_not_eq": 0.928,
+    "recall_not_eq": 0.8721,
+    "precision_eq": 0.8499,
+    "recall_eq": 0.9146,
+    "confusion_matrix": [
+      [
+        3893,
+        571
+      ],
+      [
+        302,
+        3234
+      ]
+    ]
+  },
+  "policy_on_test": {
+    "coverage": 0.7031,
+    "share_low_change_risk": 0.1943,
+    "share_uncertain": 0.2969,
+    "share_meaning_change_risk": 0.5089,
+    "precision_low_change_risk": 0.9633,
+    "precision_meaning_change_risk": 0.9379,
+    "false_equivalence_after_policy": 0.0128
+  },
+  "macro_f1_gain": 0.3571,
+  "bootstrap_95ci_gain": [
+    0.3455,
+    0.3709
+  ],
+  "gate_pass": true,
+  "ops": {
+    "device": "mps",
+    "latency_ms_p50": 3.8788,
+    "latency_ms_p95": 5.1836,
+    "throughput_pairs_per_s_batched": 674.7571,
+    "model_size_mb": 263.1447,
+    "baseline_size_mb": 7.3577
+  },
+  "team_b_targets": {
+    "accuracy>=0.90": false,
+    "latency_p95<200ms": true,
+    "false_equivalence<0.05 (binary)": false,
+    "false_equivalence<0.05 (after policy)": true
+  },
+  "behaviour": {
+    "action": {
+      "n": 3,
+      "baseline_correct": 1,
+      "distilbert_correct": 3
+    },
+    "certainty": {
+      "n": 2,
+      "baseline_correct": 1,
+      "distilbert_correct": 1
+    },
+    "negation": {
+      "n": 3,
+      "baseline_correct": 0,
+      "distilbert_correct": 0
+    },
+    "number": {
+      "n": 3,
+      "baseline_correct": 0,
+      "distilbert_correct": 2
+    },
+    "role_swap": {
+      "n": 3,
+      "baseline_correct": 1,
+      "distilbert_correct": 3
+    },
+    "synonym": {
+      "n": 3,
+      "baseline_correct": 3,
+      "distilbert_correct": 1
+    },
+    "voice": {
+      "n": 3,
+      "baseline_correct": 3,
+      "distilbert_correct": 0
+    }
+  }
+}
